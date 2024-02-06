@@ -20,6 +20,7 @@ Initially I wanted to work with speeds, but that would require post processing a
 ### 3. Tune the PA values for the speeds you need
 
 The available options are on the screenshot, but basically everything what has its own speed value in the respective page
+_The feature names might be different in other slicers, but both the macro and post post-processing can handle them dinamically as long as they match with the gcode files_
 
 ![image](https://github.com/hadesz/v2blorgr-config/assets/323035/7f1fc988-fb89-408f-b15d-4825c1f70ad3)
 
@@ -31,6 +32,7 @@ The available options are on the screenshot, but basically everything what has i
 
 default: this is the fallback value for features that does not have it's own PA (if skipped the printer configs default PA is used)
 
+
 ### 5a. Insert the activation macro into the Custom G-codes page
 
 `_USE_PA F={extrusion_role}`
@@ -39,7 +41,7 @@ default: this is the fallback value for features that does not have it's own PA 
 
 ### 5b. Set up post processing if custom g codes are not available
 
-Download the [script](https://raw.githubusercontent.com/hadesz/GcodeMacros/main/DynamicPressureAdvance.py) and set it up as any other post processing script in your preferred slicer
+Download the [script](https://raw.githubusercontent.com/hadesz/GcodeMacros/main/DynamicPressureAdvance.py) and set it up as any other post processing script in your preferred slicer (i did not test this with other slicers, the line type names might be different in them)
 
 
 ### 6. Slice and print
